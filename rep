@@ -1,0 +1,67 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Emergent</title>
+    <meta name="title" content="Emergent - AI-Powered App Development | No Code Required">
+    <meta name="description" content="Transform ideas into production-ready applications with AI. Build web apps, mobile platforms, and custom software through simple conversation, no coding required.">
+    <meta name="keywords" content="no-code development, AI app builder, software development, web app creator, mobile app development, AI coding assistant">
+    <meta name="author" content="Emergent">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://app.emergent.sh/">
+    <meta property="og:title" content="Emergent - AI-Powered App Development | No Code Required">
+    <meta property="og:description" content="From idea to app in minutes. AI-powered development platform for creators, entrepreneurs, and developers.">
+    <meta property="og:image" content="https://app.emergent.sh/logo.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://app.emergent.sh/">
+    <meta property="twitter:title" content="Emergent - AI-Powered App Development | No Code Required">
+    <meta property="twitter:description" content="Build real products with Emergent's vibe-coding platform. Emergent AI creates production-ready applications from natural language—no developers required.">
+    <meta property="twitter:image" content="https://app.emergent.sh/twitter-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/assets/site-CktRgHTk.webmanifest">
+    
+    <!-- Fonts and Styles -->
+    <!-- <link rel="stylesheet" href="https://rsms.me/inter/inter.css" /> -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://app.emergent.sh/">
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NCCB99P9');</script>
+    <script>(function(w,r){w._rwq=r;w[r]=w[r]||function(){(w[r].q=w[r].q||[]).push(arguments)}})(window,'rewardful');</script>
+    <script async src='https://r.wdfl.co/rw.js' data-rewardful='981168'></script>
+    <!-- Add Google Identity Services script -->
+    <script src="https://accounts.google.com/gsi/client" async></script>
+  <script type="module" crossorigin src="/main-CiCnnQBD.js"></script>
+  <link rel="modulepreload" crossorigin href="/chunks/chunk-CLN-lmR0.js">
+  <link rel="modulepreload" crossorigin href="/chunks/chunk-BcMzut3W.js">
+  <link rel="modulepreload" crossorigin href="/chunks/chunk-5rBBrdbz.js">
+  <link rel="modulepreload" crossorigin href="/chunks/chunk-BD9OJLJ5.js">
+  <link rel="modulepreload" crossorigin href="/chunks/chunk-DreM7Bcy.js">
+  <link rel="modulepreload" crossorigin href="/chunks/chunk-BIyfHqPs.js">
+  <link rel="modulepreload" crossorigin href="/chunks/chunk-CU-y1Q6f.js">
+  <link rel="stylesheet" crossorigin href="/assets/monaco-editor-CpN8rtOO.css">
+  <link rel="stylesheet" crossorigin href="/assets/main-E_51H7Tg.css">
+</head>
+<body>
+    <div id="root"></div>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NCCB99P9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+</body>
+</html>
